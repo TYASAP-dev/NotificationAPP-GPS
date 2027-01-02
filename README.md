@@ -141,7 +141,8 @@ Alur kerjanya:
 ```text
 .
 ├── docs/
-│   └── screenshots/     # Bukti screenshot pengujian fitur
+│   ├── screenshots/     # Bukti screenshot pengujian fitur
+│   └── videos/          # Bukti video hasil pengujian GPS
 ├── login_firebase/      # Aplikasi Flutter
 │   ├── android/         # Konfigurasi Android dan izin lokasi
 │   ├── lib/
@@ -449,9 +450,18 @@ baik.
 | 6 | Ringkasan hasil lari | ![Ringkasan hasil](docs/screenshots/06-ringkasan-hasil.png) | ✅ Berhasil, jarak, durasi, pace, dan split tampil |
 | 7 | Riwayat lari per pengguna | ![Riwayat lari](docs/screenshots/07-riwayat-lari.png) | ✅ Berhasil, hasil lari tersimpan dan tampil di riwayat |
 | 8 | Detail rute lari | ![Detail rute](docs/screenshots/08-detail-rute.png) | ✅ Berhasil, peta rute dan split per kilometer tampil |
-| 9 | Push notification FCM | ![Push notification](docs/screenshots/09-push-notification.png) | ✅ Berhasil, notifikasi masuk ke HP |
-| 10 | Fitur chat | ![Fitur chat](docs/screenshots/10-chat.png) | ✅ Berhasil, pesan terkirim dan diterima |
-| 11 | Web admin riwayat lari | ![Web admin lari](docs/screenshots/11-web-admin-lari.png) | ✅ Berhasil, riwayat lari semua pengguna dan gambar rute tampil |
+| 9 | Fitur chat | ![Fitur chat](docs/screenshots/09-chat.png) | ✅ Berhasil, pesan terkirim dan diterima |
+| 10 | Web admin riwayat lari | ![Web admin lari](docs/screenshots/10-web-admin-lari.png) | ✅ Berhasil, riwayat lari semua pengguna dan gambar rute tampil |
+
+### Video Hasil Pengujian
+
+Selain screenshot di atas, pengujian pelacak lari juga didokumentasikan
+dalam dua video berikut:
+
+| No | Video Pengujian | Keterangan |
+| ---: | --- | --- |
+| 1 | [Video hasil pengujian GPS 1](docs/videos/uji-coba-gps-1.mp4) | Sesi pelacak lari dengan GPS perangkat |
+| 2 | [Video hasil pengujian GPS 2](docs/videos/uji-coba-gps-2.mp4) | Sesi pelacak lari dan penyimpanan hasil ke riwayat |
 
 Berdasarkan hasil pengujian tersebut, fitur autentikasi, profil, push
 notification, kotak masuk, dashboard, chat, dan pelacak lari berjalan
